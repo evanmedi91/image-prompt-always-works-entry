@@ -18,3 +18,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+# Nothing Posed: candid, unposed, natural-light image prompt that always works.
